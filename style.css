@@ -1,4 +1,4 @@
-:root{--ink:#12303f;--ink2:#1b4357;--paper:#e6e8ea;--paper2:#d9dcdf;--cu:#b4622c;--cu-d:#8f4a1d;--aqua:#7fc6d6;--text:#1c2a31;--mut:#566870;--r:14px}
+:root{--ink:#12303f;--ink2:#1b4357;--paper:#e3e8ec;--paper2:#d9dcdf;--cu:#b4622c;--cu-d:#8f4a1d;--aqua:#7fc6d6;--text:#1c2a31;--mut:#566870;--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;font:400 1rem/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--text);background:var(--paper)}
 h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1;margin:0 0 .5em;color:var(--ink);letter-spacing:-.01em}
