@@ -45,9 +45,9 @@ const I18N={
   "sc": "预约检测日期"
  },
  "cta2": {
-  "en": "Call (XXX) XXX-XXXX",
-  "tc": "致電 (XXX) XXX-XXXX",
-  "sc": "致电 (XXX) XXX-XXXX"
+  "en": "Call (909) 903-8990",
+  "tc": "致電 (909) 903-8990",
+  "sc": "致电 (909) 903-8990"
  },
  "art1": {
   "en": "Protecting your drinking water",
@@ -68,16 +68,6 @@ const I18N={
   "en": "Cert. # [YOUR CERT NUMBER]",
   "tc": "證書編號 [YOUR CERT NUMBER]",
   "sc": "证书编号 [YOUR CERT NUMBER]"
- },
- "s2a": {
-  "en": "Licensed & insured",
-  "tc": "持牌及投保",
-  "sc": "持牌及投保"
- },
- "s2b": {
-  "en": "Lic. # [YOUR LICENSE NUMBER]",
-  "tc": "執照編號 [YOUR LICENSE NUMBER]",
-  "sc": "执照编号 [YOUR LICENSE NUMBER]"
  },
  "s3a": {
   "en": "Reports filed for you",
@@ -290,9 +280,9 @@ const I18N={
   "sc": "服务时间"
  },
  "hours_v": {
-  "en": "[YOUR HOURS]",
-  "tc": "[YOUR HOURS]",
-  "sc": "[YOUR HOURS]"
+  "en": "Monday–Saturday, 8am–5pm",
+  "tc": "週一至週六，上午8時至下午5時",
+  "sc": "周一至周六，上午8时至下午5时"
  },
  "f_name": {
   "en": "Name",

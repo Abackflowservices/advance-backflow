@@ -1,10 +1,10 @@
-:root{--ink:#12303f;--ink2:#1b4357;--paper:#f6f2e9;--paper2:#ece5d4;--cu:#b4622c;--cu-d:#8f4a1d;--aqua:#7fc6d6;--text:#1c2a31;--mut:#566870;--r:14px}
+:root{--ink:#12303f;--ink2:#1b4357;--paper:#e8e0cc;--paper2:#dbd1b6;--cu:#b4622c;--cu-d:#8f4a1d;--aqua:#7fc6d6;--text:#1c2a31;--mut:#566870;--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;font:400 1rem/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--text);background:var(--paper)}
 h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1;margin:0 0 .5em;color:var(--ink);letter-spacing:-.01em}
 h1{font-size:clamp(2.2rem,5.5vw,3.9rem)}h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}h3{font-size:1.15rem}
 p{margin:0 0 1em}a{color:inherit}
-.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:24px;padding:12px clamp(16px,4vw,48px);background:rgba(246,242,233,.94);backdrop-filter:blur(8px);border-bottom:1px solid #ddd5c1}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:24px;padding:12px clamp(16px,4vw,48px);background:rgba(232,224,204,.94);backdrop-filter:blur(8px);border-bottom:1px solid #cbc1a5}
 .brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:700 1.05rem "Bricolage Grotesque",sans-serif;margin-right:auto}
 .brand svg{color:var(--cu)}
 .nav nav{display:flex;gap:22px;font-size:.92rem}.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
@@ -52,7 +52,7 @@ summary{cursor:pointer;font-weight:600;color:var(--ink)}details p{margin:.8em 0 
 .langbadge{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--paper2);border:1px solid #ddd5c1;color:var(--ink);padding:7px 14px;border-radius:999px;font-weight:600;font-size:.92rem;margin:0}
 .langbadge svg{color:var(--cu)}.langbadge .sep{color:var(--mut)}
 .langnote{margin-top:-.2em}
-.strip ul{grid-template-columns:repeat(5,1fr)}
+.strip ul{grid-template-columns:repeat(4,1fr)}
 html[data-lang=tc] body,html[data-lang=tc] .form input,html[data-lang=tc] .form select,html[data-lang=tc] .form textarea,html[data-lang=tc] .btn{font-family:"Instrument Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
 html[data-lang=sc] body,html[data-lang=sc] .form input,html[data-lang=sc] .form select,html[data-lang=sc] .form textarea,html[data-lang=sc] .btn{font-family:"Instrument Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 html[data-lang=tc] h1,html[data-lang=tc] h2,html[data-lang=tc] h3,html[data-lang=tc] .brand,html[data-lang=tc] .strip strong{font-family:"Bricolage Grotesque","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0;line-height:1.25}
@@ -66,3 +66,9 @@ html[data-lang=sc] .hero-art .art2{font-family:"Instrument Sans","Noto Sans SC",
 @media(max-width:1000px){.strip ul{grid-template-columns:1fr 1fr}.nav nav{gap:14px}}
 @media(max-width:860px){.nav{gap:10px}.lang button{padding:6px 10px}}@media(max-width:560px){.brand span{display:none}.btn-sm{padding:8px 12px}}
 @media(max-width:860px){.strip ul{grid-template-columns:1fr 1fr}}
+
+.lang{border-width:2px}
+.lang button{font-size:1.05rem;padding:8px 16px;min-width:48px;line-height:1.2}
+.lang button[lang^=zh]{font-size:1.2rem;font-weight:700}
+.contact .hv{display:inline;width:auto;color:#fff;font-size:1rem}
+@media(max-width:860px){.lang button{padding:7px 12px;min-width:42px}}
